@@ -33,7 +33,7 @@
     </header>
 
     <main id="top">
-        <!-- Hero-блок -->
+     
         <section class="hero">
             <div class="container hero__inner">
                 <div class="hero__content">
@@ -56,7 +56,7 @@
             </div>
         </section>
 
-        <!-- Секция «О магазине» -->
+       
         <section id="about" class="about section">
             <div class="container">
                 <div class="about__header">
@@ -108,14 +108,14 @@
             </div>
         </section>
 
-        <!-- Секция «Каталог коллекции» -->
+     
         <section id="catalog" class="catalog section">
             <div class="container">
                 <h2 class="section__title">Каталог коллекции</h2>
                 <p class="section__subtitle">Актуальные базовые модели в наличии. Нажмите «Заказать» для быстрого оформления заявки.</p>
 
                 <div class="catalog__grid">
-                    <!-- Карточка 1 -->
+                 
                     <article class="product-card product-card--new">
                         <div class="product-card__img">
                             <svg viewBox="0 0 300 400" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
@@ -133,7 +133,6 @@
                         </div>
                     </article>
 
-                    <!-- Карточка 2 -->
                     <article class="product-card product-card--hit">
                         <div class="product-card__img">
                             <svg viewBox="0 0 300 400" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
@@ -151,7 +150,6 @@
                         </div>
                     </article>
 
-                    <!-- Карточка 3 -->
                     <article class="product-card">
                         <div class="product-card__img">
                             <svg viewBox="0 0 300 400" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
@@ -169,7 +167,6 @@
                         </div>
                     </article>
 
-                    <!-- Карточка 4 -->
                     <article class="product-card product-card--new">
                         <div class="product-card__img">
                             <svg viewBox="0 0 300 400" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
@@ -186,8 +183,7 @@
                             </div>
                         </div>
                     </article>
-
-                    <!-- Карточка 5 -->
+       
                     <article class="product-card product-card--hit">
                         <div class="product-card__img">
                             <svg viewBox="0 0 300 400" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
@@ -205,7 +201,7 @@
                         </div>
                     </article>
 
-                    <!-- Карточка 6 -->
+                 
                     <article class="product-card">
                         <div class="product-card__img">
                             <svg viewBox="0 0 300 400" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
@@ -227,7 +223,7 @@
             </div>
         </section>
 
-        <!-- Секция «Оформление заказа» -->
+        
         <section id="order" class="order section">
             <div class="container order__inner">
                 <div class="order__info">
@@ -280,7 +276,7 @@
         </section>
     </main>
 
-    <!-- Подвал сайта -->
+  
     <footer id="contacts" class="footer">
         <div class="container footer__inner">
             <div class="footer__col">
@@ -311,7 +307,7 @@
     </footer>
 
     <script>
-        // Автоподстановка товара при клике на кнопку «Заказать»
+        
         document.querySelectorAll('[data-product]').forEach(function(btn) {
             btn.addEventListener('click', function() {
                 var select = document.getElementById('product');
@@ -322,7 +318,7 @@
             });
         });
 
-        // Клиентская валидация и обработка отправки формы на JavaScript
+        
         var orderForm = document.getElementById('orderForm');
         var formAlert = document.getElementById('formAlert');
 
