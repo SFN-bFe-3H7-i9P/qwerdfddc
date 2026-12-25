@@ -1,4 +1,4 @@
-       /* Базовый сброс и переменные */
+      
         :root {
             --color-bg: #FFFFFF;
             --color-bg-alt: #F5F5F5;
@@ -66,7 +66,7 @@
             max-width: 600px;
         }
 
-        /* Кнопки */
+     
         .btn {
             display: inline-block;
             padding: 14px 28px;
@@ -150,7 +150,6 @@
             font-size: 15px;
         }
 
-        /* Главный экран (Hero) */
         .hero {
             background-color: var(--color-bg-alt);
             padding: 64px 0;
@@ -200,7 +199,7 @@
             max-width: 560px;
         }
 
-        /* Секция «О магазине» */
+
         .about__header {
             max-width: 720px;
             margin-bottom: 48px;
@@ -237,7 +236,7 @@
             color: var(--color-text-muted);
         }
 
-        /* Каталог коллекции (CSS Grid + псевдоэлементы ::before) */
+       
         .catalog {
             background-color: var(--color-bg-alt);
         }
@@ -320,7 +319,7 @@
             font-weight: 700;
         }
 
-        /* Оформление заказа */
+      
         .order__inner {
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -400,7 +399,7 @@
             resize: vertical;
         }
 
-        /* Подвал сайта (Footer) */
+     
         .footer {
             background-color: var(--color-accent);
             color: var(--color-bg);
@@ -453,7 +452,7 @@
             color: #999999;
         }
 
-        /* Адаптивность (@media) */
+  
         @media (max-width: 900px) {
             .hero__inner {
                 flex-direction: column;
